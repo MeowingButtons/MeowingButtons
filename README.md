@@ -1,3 +1,4 @@
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=4000&pause=500&color=F7C063&width=650&lines=Weren't+we+the+stars+in+heaven%3F;Didn't+you+believe+in+me+%2C+papa%3F;Yeah+you+helped+me+the+whole+way+through;But+I+couldnt+say+the+words+like+you.;I+was+scared+lando%2C+but+I+wanted+to.;And+I+dont+wanna+talk+about+anything;I+dont+wanna+talk+about+anyone;I+wanna+sleep+in+your+car+while+you're+driving;Lay+on+your+lap+while+Im+crying+T_T" alt="Typing SVG" /></a>
 <img width="2345" height="1737" alt="image" src="https://github.com/user-attachments/assets/b96472e9-acac-4249-815b-d2890640a4af" />
 
 </div> <div align="center"> <details>  
@@ -7,6 +8,3 @@ ageplayers , antis , extreme babying , i do not like it :( i’ll go away !! <di
 </details> <div align="center">
      <img src="https://github.com/MeowingButtons/MeowingButtons/blob/main/dniii.jpg?raw=true" alt="Button Description" width="17%"> 
 </div>
-<p align="center"> 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=4000&pause=500&color=F7C063&width=650&lines=Weren't+we+the+stars+in+heaven%3F;Didn't+you+believe+in+me+%2C+papa%3F;Yeah+you+helped+me+the+whole+way+through;But+I+couldnt+say+the+words+like+you.;I+was+scared+lando%2C+but+I+wanted+to.;And+I+dont+wanna+talk+about+anything;I+dont+wanna+talk+about+anyone;I+wanna+sleep+in+your+car+while+you're+driving;Lay+on+your+lap+while+Im+crying+T_T" alt="Typing SVG" /></a>
-</p>
